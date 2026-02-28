@@ -30,8 +30,12 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
+# local env files — NUNCA commite credenciais!
+.env
+.env.local
 .env*.local
+google-services.json
+GoogleService-Info.plist
 
 # typescript
 *.tsbuildinfo
